@@ -1,5 +1,6 @@
 # 👋 Hi there, I'm Mehmed Syuleyman!
 
+
 I’m a passionate entrepreneur and full-stack developer with a mission to create innovative, tech-driven solutions that empower businesses and clients to reach new heights. My journey began in 2014 as a project manager and entrepreneur, hiring talented developers and designers to bring my ideas to life. Since 2021, I've been hands-on in development, combining my technical skills and entrepreneurial mindset to build full-stack applications with impact.
 
 
